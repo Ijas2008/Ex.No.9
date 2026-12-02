@@ -1,6 +1,5 @@
 # Ex.No.9 – Exploration of Prompting Techniques for Video Generation
 
-## Date: 11/09/2026
 
 ## Name: IJAS J
 
